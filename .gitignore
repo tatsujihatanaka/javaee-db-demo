@@ -1,2 +1,13 @@
+# Maven のビルド成果物
 target/
-.mvn/wrapper/maven-wrapper.jar
+
+# Eclipse の設定ファイル（チーム開発の場合は除外が一般的）
+.settings/
+.project
+.classpath
+
+# OSの一時ファイル
+bin/
+*.log
+.DS_Store
+
